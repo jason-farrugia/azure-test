@@ -27,4 +27,4 @@
 ## 5. Integration checks
 
 - [x] 5.1 From `portal/`, run `npm ci`, `npm run build` and `npm test -- --watch=false`; verify the build and full portal suite pass.
-- [ ] 5.2 Run locally against #1 using the documented configuration. Verify fresh login, direct dashboard denial, 403 for unknown username and wrong password, then successful seeded administrator retry to a blank dashboard. Confirm the browser posts directly to `/login` without recording credentials or JWTs.
+- [x] 5.2 Run locally against #1 using the documented configuration. Verify fresh login, direct dashboard denial, 403 for unknown username and wrong password, then successful seeded administrator retry to a blank dashboard. Confirm the browser posts directly to `/login` without recording credentials or JWTs.
