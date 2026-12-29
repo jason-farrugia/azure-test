@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:ca0dd71be68be718d720461fc5f7279cc7b98768a13aced651a007450f0b55ce",
+  "claims": [
+    {
+      "id": "claim_939d8ade02b44cf297a0f281eb96af31",
+      "statement": "Login clears the previous session, posts username and password to /login and stores accessToken in sessionStorage only after checking JWT structure, HS256 and expiry, not signature validity.",
+      "evidence": [
+        {
+          "resource": "repo://portal/src/app/authentication.ts#L6-L51",
+          "version": "repo-lines-v1:sha256:81cf571b3f513fd2d9916ee6721c3157b7496114ca4288d48efba257aa1ceef3:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmYTcwMWY1ODdmYTE4YjYzYjk3ZDI1YTdjMDNiOGQ2M2UzZjVhNTM3MDY1YjcxNmY0OTJlYmI2MzBlOGJhYjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0ZTQyMDhjZDZmZmI4YzRhMzU0N2IyZjU0YWRhMTk5NzhjM2YzNjVlNzhmOTUwMmVmNTE0NWNkZDJhYTg1NDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBiZTRiZjk0ZTJmY2Q0NWE0ZmQ1Y2M3OGE5ZmM2ZGMzY2I5N2QyODRkMjhkY2VhY2ZlMTJkYTMzMTczYTkyMTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZmOWNhODEyZWQ5NmI1ZTRmZDA3NmNmOTc0Mjk4ZTBmZmIyZjViMGQ0OGViZTIyMWI1ZGQxMWYzNjdiZGFlMGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_438a7a5ed28044be95a3b94fd4ed9073",
+      "statement": "The form navigates on success and distinguishes 403 from other failures while allowing retry.",
+      "evidence": [
+        {
+          "resource": "repo://portal/src/app/login.ts#L69-L97",
+          "version": "repo-lines-v1:sha256:5730e878e824d7163e3aaa9f36f9f058efdfc2d2c10b8acc4977fb9a91cd29e6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxYmQxOWViOTUyZTliMWFiMzdkOWE0ZjcwMmIxMmIwMzRlNjQwZWQyZTY1ZWNiOGRkMGU1MzRkZDlmMGZiODgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEzY2U3NTQyNDk4YWM4NzkzNjViNTkwNzYzYWY0MTQ5ZWE1ZTUyMjM0ZDEyMmM5OTI1MTE2NGE5OGExYjM3OTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_02b49e3a58264243b702e3469e4a1597",
+      "statement": "The root redirects to login; the blank dashboard requires a current token rather than a role and redirects on session expiry, which the service monitors with a timer.",
+      "evidence": [
+        {
+          "resource": "repo://portal/src/app/app.routes.ts#L5-L9",
+          "version": "repo-lines-v1:sha256:40fedca537a05e0f3c6ed662fb98b620442e22e7ae872c24a72569a34ebb40ba:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGJlM2FlOTMyZDY5OGY4ZWE4OWZmYjg3MDY0MjcxM2FkY2Q1MDBiNWUyOTc2ZTdlZGE4YzBlMTNjNmVjOGJjMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjAyZDJjMGQ2ZGM1ZTc0ZDkyZmExNGI5MWRiZWEyNjQwOTBiZWIzNWZkYjkxODhkOWIzNDExODFkY2U5ZjRjZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTNkMjg4ZTI5YjdmZTY3OTM4YWJkOTI3YzRiMWUxOTBiN2FmMWY3ZGQ1YTNhMjMyOTc4YTg0N2Y1N2ZmODIxMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://portal/src/app/authentication.ts#L53-L90",
+          "version": "repo-lines-v1:sha256:c2b3f7da6f90cd1edbec499a1e8095fc2ece80ff446be2a88b3a9e28b4562826:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmZTBhMTVkMTZlNzc4ZjZkNjI5MGY3N2ViZjNhYjJiNTI0ZWUwOTkxZDM0YzlmNDc0OGJlYmY1MjY3YzNiMTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkYWIxOGIwN2YzMGRlNmE0OTNlODkyYmQ2NGU0MjMxYjI4MTkxNzJlMGIzMDc0YjBhOTBkOTgwYjBhNWQ2ZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
+        },
+        {
+          "resource": "repo://portal/src/app/dashboard.ts#L6-L17",
+          "version": "repo-lines-v1:sha256:2c6546fa80e0c763ed4f126c0e483b54fb70ca6e563fd24dcdeecd0f4059e840:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5ZjEwMGRhMmJkMzFjYTQyMDYwY2U3MjdjMjAwNjU3MGUzMzZmNTU0ZWYxY2U2M2Q5MzI2MWE0NTVkYmM5MjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3MWVkOGM1MmZjNjEyNDQ3MjJjZTM5OTIwNzg3OTAxYzNmZjgxN2RhZmYyNWE1YWM5NDYwMTQ2YWJmYWJlMzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_913457a7ee644c029bebaedfaae4e28b",
+      "statement": "The registered interceptor adds bearer credentials only for opted-in HTTP(S) requests to the configured API origin outside /login with a current token.",
+      "evidence": [
+        {
+          "resource": "repo://portal/src/app/app.config.ts#L11-L17",
+          "version": "repo-lines-v1:sha256:081d8d3777098378eb2c9c98efde04a802a0137f7c0309b7ac496db252549f7b:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTg5OWExNjgxZTMzYWE0YTJlMzY5ZTViNjI4YjVhZjdjZGMxMDcyZjFhYTg2MTU4Y2I3NDRiOWNiZDI2ZTk2MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTY0ZDhjMDczNDI5ODkzMTAxNTc2ZDg4ZDk5MTI3ZTg5ZDY4OTFkM2IxN2U4OWRmMDJlYzlhZTcwNzA1ZDhiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjM0Njk4NmU0MjJhY2QzODEwZjg3NTRkM2E4NWU2OTAxMWI1NGI0YzIyZWU4OGEyOGQ0ZGFmNmQzYmNjMDZhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWExZDFhNjMzOTAyMjljNzk4MzQ3ZTgzYTA0MDU0NDFjOTQwMDAzNTI4NGFkMTY4YzFiZjZjZGYxZDcwYTM3MCJ9"
+        },
+        {
+          "resource": "repo://portal/src/app/bearer.ts#L6-L23",
+          "version": "repo-lines-v1:sha256:4c9e6553cb1bbb21e1d0feada7aecb9ede245342c91238a548743064cdf32dfe:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyNWQzNDU0YTZkNzFmOTdkZjE1NGQwODRlMWYwMTdlZmI5OTk0YjI3NzZmYzFhYjA3OTY5MmQ5MjkxNWQ0MTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMWQxYTYzMzkwMjI5Yzc5ODM0N2U4M2EwNDA1NDQxYzk0MDAwMzUyODRhZDE2OGMxYmY2Y2RmMWQ3MGEzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3Mjk5NjkwYmJkZTVhYjBiZGI5NWQ5NzU4MTM3NmFkMTQ1OWI2MDYzNjA2MjI0NzNmMzI5ZWI4ZGU2OWNiZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-29T17:49:24.235Z"
+  }
+}

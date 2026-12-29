@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/authentication.md": {
+      "pageVersion": "sha256:ca0dd71be68be718d720461fc5f7279cc7b98768a13aced651a007450f0b55ce",
+      "completedBy": "copilot",
+      "completedRunId": "38154960-5bd6-4c37-995d-188d20c92686",
+      "gitHead": "a8697da10c374d2d0f1ca9b321d99804ffd8fbfb",
+      "sourceFingerprint": "sha256:8f405f82029319ad49084125cffbcd19fc5eee58299b411683e6c8720eb2b95d"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:5eb44d4e00c1c4701caab94ea0fb8e3997e4fd2ac49ff5df7eedf2e478dc0f01",
+      "completedBy": "copilot",
+      "completedRunId": "38154960-5bd6-4c37-995d-188d20c92686",
+      "gitHead": "a8697da10c374d2d0f1ca9b321d99804ffd8fbfb",
+      "sourceFingerprint": "sha256:8f405f82029319ad49084125cffbcd19fc5eee58299b411683e6c8720eb2b95d"
+    }
+  }
+}

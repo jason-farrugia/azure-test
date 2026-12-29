@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:5eb44d4e00c1c4701caab94ea0fb8e3997e4fd2ac49ff5df7eedf2e478dc0f01",
+  "claims": [
+    {
+      "id": "claim_cfb22112e05c4000949d9b0ac82dc5b6",
+      "statement": "The Angular 21 portal documents Node 24 and npm 11 and provides npm scripts for serving, building, unit tests and browser tests.",
+      "evidence": [
+        {
+          "resource": "repo://portal/README.md#L3-L8",
+          "version": "repo-lines-v1:sha256:41b531f2d4cc7e23bdd69ecea0165175f18ec172f06525a896ba32b2c71ce9aa:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzU4ZmM2NjMyYjMyY2Q3ZTcyMmJkYmRmZTIyYjA5ZDI3N2M3NTJjNWI2MjIxYjg5YTA4YTcxNzJjMTRhOWIxYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzY1MzhlOGJjOGIwMjY3NWVlZDEwY2MyNzVlMTM0OTdiNzQ4ZDc3YmQzODBmYzc2NzM0ODFhZGIxOGJiODUzYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDdiZmNmMjllYjAyY2M5MjE1MGJiMzg0YjYyYjBjNDI1NjUyMzIzNTI4ODliN2I5ZTczMjg4MjA3NWZiMjQ4YyJ9"
+        },
+        {
+          "resource": "repo://portal/package.json#L4-L21",
+          "version": "repo-lines-v1:sha256:4ac29a7f36961dfae7f2de9b927f0a0d5b24e9b001175dea55ff7b96a020d701:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0ODMzZDU5NDljMDNhNDBjYTk1MjQ5MTYxMGE2NjU5NjQ0YjNhYTQ2NjM2MmY3OTkwMjBkYmYxOTgxNTQ3ZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhYzE0ZjZmYzFlM2QxNDNmYmRiOGJhNGY4ZGQzNDU3NTYxMDBkNTlkNDExMWJhNDQzMjQ0ZTA3MWViMzQ1MTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjczYWMzOThjY2MyNjAyODc3MDVjYmFjYmM5MGYwODAyZjY1NzllZWI3YTE0ZGZhNDRlZWMyODFlNWNjYjA4ZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY1ODYxNTJjYjQzMjNjNDU5OGI5ZjJjZGE0M2FlNmMyYWQyN2E5YjJiYmVhZWFiMzc4MDM5YTkyMGIzZTEwMTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1dffbafe43f648df90ee11e5fad794cb",
+      "statement": "Development uses a separate configurable API origin while the production build defaults to the browser origin.",
+      "evidence": [
+        {
+          "resource": "repo://portal/angular.json#L45-L69",
+          "version": "repo-lines-v1:sha256:e3d06ac8ad24d6187cf22a9fd6e225c16e56c8ac5b232616c02e269d0469e224:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0NzZmZjQ3NThkZDAxOWU4NWQ1OWUyNTYyMTljNDFjYjQ0NzdjYzUxMGQ5M2Q4YTk0ZTY3MTFlYjMyNGIxZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwMTI3NGZiY2JmMWI4NzgzMzY5NGEyZTU1NWU1YzFmM2MwZjU5NDc3MDJmZTU0ZDgxYTk3NjBlNTU3YWU0NjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQzODc3ZDJkMjNjNmU1MTFjM2EyMjhlYTQ4ZmQ0MTc0NmM5YTI3NTIxNGVhOGQ1ZTlhMTVhMjFkOThlYTIzMmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2NjU4OTJmMjJmNDliZTNlMmNiMTA5YWQwM2Y2YTI1MDZhYjk2MWVkNWM5NzgwMTJjYjUxODdmMmU5ODg2NWYifQ"
+        },
+        {
+          "resource": "repo://portal/src/environments/environment.development.ts",
+          "version": "repo-file-v1:sha256:53c5d48959fd9b034ab3b638d2881a5e5e053812130a9577a9be39d75268549d"
+        },
+        {
+          "resource": "repo://portal/src/environments/environment.ts",
+          "version": "repo-file-v1:sha256:2c3c0e5573cb5e382cde06b604fc577c59c164ec7eb73643e59557e6f871339b"
+        }
+      ]
+    },
+    {
+      "id": "claim_0c35fdf18fda40fbb38f7ee68331105c",
+      "statement": "Same-origin hosting serves Angular for GET navigation but preserves POST /login for the API; separate origins require CORS.",
+      "evidence": [
+        {
+          "resource": "repo://portal/README.md#L16-L25",
+          "version": "repo-lines-v1:sha256:3e1e3e78accffb11ab7e60da064a42c64480136f2f1e3ac73fce7e5524b07879:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmNjIwNjA5OGRhMjE2ZWQ2MWJlNWU2ZTY2NzczZWJmMzk5NmNlNzZmNjkzYmI1MGFiNTgxYmUwNTM0Zjc5ZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3NDEwMjc4Mzc0OTk5Y2EyOTYxNzUyOGVkYzZiNDVkMWE4MTVjYzgxZGI1NTgzY2I5NWEyYjhiMTU1OWFmYWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRmZGIzMDRkMzk2NDFiNDc0ZjUyNGZlMTJkNmFmNWY4OTVmZjQwY2FlNmMxMWVhMWRkOGUxMjUxMTZmN2VjMGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI0MDc5ZWFjNzEzYmYwYTBiNDZiZDk5MmNjMDI0ZDEyNmI0NGI5ZTNhMTcwZTYyNDlkZTkyOGM3YjU4ZWJiZjgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4181d683e6d34b54946d37e2141ba35a",
+      "statement": "The Chromium suite targets a seeded same-origin deployment for rejected credentials and successful retry and simulates network and token failures.",
+      "evidence": [
+        {
+          "resource": "repo://portal/README.md#L32-L47",
+          "version": "repo-lines-v1:sha256:b7f9b8176302b05abc9de74483c22e9bd76afd0ddda1e641b13963759aaf2c76:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1ZTY5YjBiZjU3OTk1NjcwZWM1NjJkODU4YzMzNjFjZmZjYmFiYTFiYjA3ZTM0NzNhMTBjMzAxN2M4NWQ2NTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc0NjJmNTIxNzg1MWE5MDgxNjk3NWYwMDVlM2JlYjM4ZThmOTI1NjIyYzQ0NWU5YjY4NzM0YjFiMTdiNjczODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljOTgzM2Q0NDQxZDIyYjQ4MzVjNzg5NTdkNGRiNWJjYWZjNGRmMmRiZGYxNmYxZGY1OWE5ZWU4MmQ2YTYzZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-29T17:49:24.235Z"
+  }
+}
