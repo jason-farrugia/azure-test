@@ -28,3 +28,20 @@ is no development proxy. Never put credentials in environment files.
 npm run build
 npm test -- --watch=false
 ```
+
+### Login E2E tests
+
+Run against a disposable, seeded #1 API serving the production build on the
+same origin as described above. Set `PORTAL_ORIGIN` to that trusted origin
+(without a trailing slash) and supply `ACUITY_TEST_ADMIN_PASSWORD` through
+your test secret provider. Use HTTPS with a trusted certificate or isolated
+loopback for local testing. From `portal/` after `npm ci`:
+
+```sh
+npx playwright install chromium --only-shell
+npm run test:e2e
+```
+
+Chromium submits real `POST /login` requests for both 403 cases and the
+successful retry. Only the network failure and unusable JWT cases intercept
+requests. The expiry check advances browser time, not the API clock.
