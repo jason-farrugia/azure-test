@@ -21,8 +21,19 @@ public class LoginTests(LoginFixture fixture) : IClassFixture<LoginFixture>
         Assert.Equal("admin", (await db.Users.SingleAsync()).Username);
     }
 
+    [Fact]
+    public async Task LoginAllowsOnlyPost()
+    {
+        using var response = await fixture.Client.GetAsync("/login");
+        Assert.Equal(HttpStatusCode.MethodNotAllowed, response.StatusCode);
+        Assert.Equal("POST", Assert.Single(response.Content.Headers.Allow));
+    }
+
     [Theory]
     [InlineData("")]
+    [InlineData("null")]
+    [InlineData("[]")]
+    [InlineData("{}")]
     [InlineData("{")]
     [InlineData("""{"username":"admin"}""")]
     [InlineData("""{"username":"admin","password":null}""")]

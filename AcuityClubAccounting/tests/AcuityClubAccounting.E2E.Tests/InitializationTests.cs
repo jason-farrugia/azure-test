@@ -1,3 +1,5 @@
+using System.Net;
+using System.Net.Http.Json;
 using AcuityClubAccounting.Domain.Entities;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -41,7 +43,8 @@ public class RestartTests(LoginFixture fixture) : IClassFixture<LoginFixture>
     {
         await using var db = fixture.OpenDatabase();
         var admin = await db.Users.SingleAsync();
-        var replacement = new PasswordHasher<User>().HashPassword(admin, Guid.NewGuid().ToString());
+        var password = Guid.NewGuid().ToString();
+        var replacement = new PasswordHasher<User>().HashPassword(admin, password);
         admin.PasswordHash = replacement;
         await db.SaveChangesAsync();
 
@@ -49,5 +52,10 @@ public class RestartTests(LoginFixture fixture) : IClassFixture<LoginFixture>
         var existing = await db.Users.AsNoTracking().SingleAsync();
         Assert.Equal("admin", existing.Username);
         Assert.True(existing.PasswordHash == replacement);
+
+        using var previous = await fixture.Client.PostAsJsonAsync("/login", new { username = "admin", password = fixture.Password });
+        Assert.Equal(HttpStatusCode.Forbidden, previous.StatusCode);
+        using var current = await fixture.Client.PostAsJsonAsync("/login", new { username = "admin", password });
+        Assert.Equal(HttpStatusCode.OK, current.StatusCode);
     }
 }
