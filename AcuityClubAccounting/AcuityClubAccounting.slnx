@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AcuityClubAccounting.Domain/AcuityClubAccounting.Domain.csproj" />
+    <Project Path="src/AcuityClubAccounting/AcuityClubAccounting.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AcuityClubAccounting.E2E.Tests/AcuityClubAccounting.E2E.Tests.csproj" />
+  </Folder>
+</Solution>
