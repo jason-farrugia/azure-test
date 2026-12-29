@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:06a9faabd496a47dfbe82ba6835bc295f2027d7de9ce86cfeefc76dee1bc7461",
+  "claims": [
+    {
+      "id": "claim_c99aec9dbef24df3b66d076ab074d3b3",
+      "statement": "The solution selects SDK 10.0.405 with latestFeature roll-forward and builds from AcuityClubAccounting.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/README.md#L3-L11",
+          "version": "repo-lines-v1:sha256:4123ff08ae9a93ae5e6f7954b04ebd69a928db28fdf04f2b31ff4e82aa34e52f:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWY0ZTVmNDg3NzE5NzJiNmY1NmNjOGQzODFmMzQ2MWRkOTE5MWM2NmMyYzliNDRkNTcyMzY5ODA4ODEzOWQ2OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGI0ZmRiOGNjZmQ2NjJmOWZiYjY2YWIyMDQ0MTE0Zjg0OTViZGMwNWFjMmJjM2FiYzVlNTlhZmQzOTM2NzVmOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGYwY2RkYjBiNGM0MjkwOThkMGI5MDVmYTVkYTY2MDZmNmU2ZDQyZTcyMzllMTVhMjY3Zjg4YTM0YTNiYTZkYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjFjMGE1NzVlMTg4MGM1NDY1N2U4NzlmYzczNDE1YmQwOGM0YmJiMDhkMjkxYWJhNzhiN2YyZDNmZDU0NTc1MSJ9"
+        },
+        {
+          "resource": "repo://AcuityClubAccounting/global.json",
+          "version": "repo-file-v1:sha256:c624f25a236cc2c931aba071741affdf50322fafbd0c4276afd354885a5acd80"
+        }
+      ]
+    },
+    {
+      "id": "claim_b5ea1e578e034d9cb2ca3f096249cad6",
+      "statement": "Runtime provisioning uses a separately supplied appsettings.json, signing key and initial admin secret, with migration permissions required at startup.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/README.md#L17-L24",
+          "version": "repo-lines-v1:sha256:0437a72f4e80314b7dd77255b53c82169261e11044ccfce1dd627ac35632f45d:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjYyNzY0N2Q4M2UzMzUyMGFhZWE0MGIzODg3YWM3YjE2MDI2MmFkMjAzZjdjZmY1NjQ1OGQxYWU1OGIyYWYyNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWY3MjE4ZTllMGJkMzIwMmViZTNlZWY3YjEzYWQ4N2NmNzdjMTdkY2FkMGFlZWM5ZGEyMjRmNDAyMTcyMDg1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjZlMzQ5MzU4NmJhZDdhY2YyMjM0OTg2ZTUzMDVjNDQwMTBjOTJmZjU3ZWU3ODMxYTM3ZmU4YWM0NGY1ZjQ2YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzA4YzUxNzc1ZTYyN2Q5MmZmMTliZGU1ZjFjYjc5OWM1NWYyOTJkNGNjNGNjZjlhZjhmMmViYTk0M2E0ZWNmZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_807b7b2fb9544e3a87132efdc6315b22",
+      "statement": "Startup rejects an empty DefaultConnection or a signing key that does not decode to at least 32 bytes before migration.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/src/AcuityClubAccounting/LoginSettings.cs#L5-L20",
+          "version": "repo-lines-v1:sha256:f1efb132fc33fcf41818e36e1edf8ee9e7f59201513915fc96023b649aa85f60:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkOWRjZWY5NmFjYjgxMTkxNjgxNmU1OGM4ZjIyNzQzMzkzNDYyYmVjMzRlYzQ3MzJmOGEzZGMzZWY1YWRlN2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3OWU2NTc3ZWQ0YjZhZDNmMGQwNzQ2NmNjNDQxZGQxM2Y4NWVlYWQxZWQxNjI5YjQ2NzFjMjUwNWQxODRiYTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhlNzVkZjNjZjVkMzgxNWQ5YWEyMGMyZGYxZDAxNmMxNWMwZWVmNDJmZWJmMDdiM2Y4YjE4ZDM2YmZjZTFkNDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3OTRkMDJhODEyMTk0NGQxNzZkMjY1ZTliYjljYzU5ZjZhYjg5MGJjYWRmOGFlZmRlYmRiYmI0ZjJlYTg0NDQifQ"
+        },
+        {
+          "resource": "repo://AcuityClubAccounting/src/AcuityClubAccounting/Program.cs#L19-L25",
+          "version": "repo-lines-v1:sha256:7cfc54ba02bbfa72d111b727b0d978505574c7df4141d4ed37888d04091dce5f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDE5MjlhMTc5NmMxYmFhYzgxZTc0ZGUyZGI2ODI1M2M1YWI2MmFiNDJmMWFlNTA4ZGRkY2UyYThjZTkyMWY4MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzM2YjE0NTRjMWNjNTg4NDRhOWQ1Mzc2ZGEyMDRmMTJhZjEzMmVkMjQ3YTk2ZjZhZDk4Yjc1NzlhMjJkZjY3YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGRjNzJmMGEyMTE5MTI1YjU2YTc0MjM2YmVkOThhYTNhNDY1NDM4Y2Y1Yzc4NzQyMTY5YTU4N2RlMDBiMDE1ZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6ff651e32c554af1a89300e246c5b7ea",
+      "statement": "POST /login returns 200 with accessToken, 403 for invalid credentials or 400 for malformed JSON, with no registration endpoint.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/README.md#L32-L34",
+          "version": "repo-lines-v1:sha256:46ff041296f312c99edfd8232f256fb9fb2900a138758e1fc16887a076d7df57:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODllYTUxMGFjNjExOWExMTkzMjU3NGExMDA4YmI2MWEzOWZkODcyNDI5ZTdjZDg3Y2FhMDMxYzg5MzM5MTY5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODA4YzZlM2M3NmI5YWI2Y2UzODFjNTMxMjhiMzg4YmQ0OWMyZjI5YzQ3YmYxNzFiYmJlZjVjNzFhYWFmOWVjMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODM1ZTJmMDFkNzI3OTIyODhiZmRmODU2MmViYWY4NmFkZmY4NDZlM2IzZGYyZDg3OWI2YmJlZmMxZjEzMjA0NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7b89fec722214535b8b856f1709b8ff7",
+      "statement": "LoginFixture requires FACTORY_SQL_CONNECTION_STRING and generates a random password unless ACUITY_TEST_ADMIN_PASSWORD is supplied.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/tests/AcuityClubAccounting.E2E.Tests/LoginFixture.cs#L19-L32",
+          "version": "repo-lines-v1:sha256:2d0c8ce0fd6cad8ad52e8b62024f2f8a3d9f5ec6f0c38a1c4f6615f7b642a0d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyZTQxMDZkMjI4MmRkZWY4MGQyYWFhZTlkMTA3NmFkOGM1NjUzMWZhMDNlMmM3MjhkZDlhNTA5OGJiOTYxOWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRmMDBkZTdmZGViMGM1OTAwNjY3NzUwNmUxNWY0NWU2OWRjZjdmY2Y4ODQ5YzNhM2E0ZmNlYTQ4NWYwMjQzM2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmZTk5MWZlMzEwYTg5MjhjYjhlZThkNGNmNDY0YTc1YmRiYWZkYWM0YTkwYjJhZmFlMjFlYWY3MTMxYWE5M2QifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5263915cac6e4104a7533f5a8c7c145b",
+      "statement": "The fixture runs Kestrel on a dynamic port and disposes its unique SQL Server database and settings directory.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/README.md#L26-L28",
+          "version": "repo-lines-v1:sha256:abf539853b2b9234499e575784c03f272fd110fca2c7f469a94d81140efd4fd1:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTcyNGI2YWJjMDc2OTJhNzFkNmY4NDcwMWE5ODQ3NjIzYThjOTMxNDVjZmM1ZWYyZWJhMjE0YTJmMzllN2QyMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNThjY2E4MTg3YTkzMjlhYWEyNGEyZmIyMjhhNTMzZGMzMGVmNjRhN2Y4MzJlZjAxOGRiOGE0NzU0OTg0MGRkZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODQ1Mjg1YjdjMTRjY2QzNWFhN2U5MjU2NGIwNzdjZTdkZGNhMWZmNDIzOGE1ZjdkYjI3MDM3Mzc4ZDRmZGJmZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODM1ZTJmMDFkNzI3OTIyODhiZmRmODU2MmViYWY4NmFkZmY4NDZlM2IzZGYyZDg3OWI2YmJlZmMxZjEzMjA0NCJ9"
+        },
+        {
+          "resource": "repo://AcuityClubAccounting/tests/AcuityClubAccounting.E2E.Tests/LoginFixture.cs#L14-L16",
+          "version": "repo-lines-v1:sha256:cf517ca6fb7cc1dd2c54d81d7a9a0e895b9378898c0cf1441cdae4bd9ac54f98:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWFjZDJkNmJkYWQ1NWZiNzg4YzA0ZmNmMGQwNWRkNmM0YzAwNGZhZDEyYWZkYTU4YzdiYjVlMjNkNDVmMTU2OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjc1NzNmZWQzZDgzOTE4ZGUyMTdiYzMzYWRjM2UwMWFmMmU5ZjYzZWMwMTY5OWExMmQzMWNmNjBlMzhkZDU0ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTUxZjczZTFlYjgyODhmYzFmOGY0MTI0OGQzMDM4MzljMDgxZjVmYTE2YjhmMjg2YmI5Yjg5MmEwOTk1MWM2ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGIwOTcwNjE1ZTE1NzkyY2U3OWI4N2Y0NGNmZDcxMmUwYTE1ZjVkY2U1OGU5MThmOTQ1NTIwM2E0MDQ3Mjk4NyJ9"
+        },
+        {
+          "resource": "repo://AcuityClubAccounting/tests/AcuityClubAccounting.E2E.Tests/LoginFixture.cs#L60-L90",
+          "version": "repo-lines-v1:sha256:1fed2c71aa104eb0c1c75bee02530d5a0e71c7ac7e13eece9cb3b103f6602bfc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhZmNhZWRmZmE1NmY4NmJjNTdiNGU5NWZhYjQxNjBlNTZkMmY1MzdkMGIzNTM2OWY3ZDQ2ZjJiN2Y1NGJlNDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1ODViZDQxOWFjYTIxNzI0YzA0MmU1ZWMzMzhjZTc0ZDkzMGU2NDNkYWZlMzcwNjhmZjkwNTIzYjViMmMzZDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5OWJkZWZlZWFjYTYzNDBlMDI5MGRjODZlODg5Yzg5ZDVlMTg5YWE1YmE0NGI1ODViM2I3MDczNGY0YTYyZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJmM2UzN2Y2NzljZDY2NzAyYjcxZjNmOThkN2IyYjYyZTAwMGEzM2FkYjQ4OTE1NDdjNjZhOTJkNDEyNGIxNzkifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-29T17:41:50.903Z"
+  }
+}

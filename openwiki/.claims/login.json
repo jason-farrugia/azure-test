@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:28e1b254efbccaa1ceed178ccde1b55928afb8b3ec5cc158d8bacb23ca1d48f4",
+  "claims": [
+    {
+      "id": "claim_fc53d639ea6643f89ec944926848fd52",
+      "statement": "POST /login requires username and password, returns 400 for invalid JSON input and empty 403 for unknown users or failed password verification; no registration route exists.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/README.md#L31-L33",
+          "version": "repo-lines-v1:sha256:3963afa6fd00a9e6fbb7a0dbc42c74433718bdf86a4c1e51e7db0adc4cb93b93:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjVlMjQ4N2JiZTQyZGZkMzllMmQ3YzIwYzZhMWFkMjVkYjk2ZGI0NDkzZjk0OTIxYmUyMjk3ZDYwMzFhZTZlNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODA4YzZlM2M3NmI5YWI2Y2UzODFjNTMxMjhiMzg4YmQ0OWMyZjI5YzQ3YmYxNzFiYmJlZjVjNzFhYWFmOWVjMCJ9"
+        },
+        {
+          "resource": "repo://AcuityClubAccounting/src/AcuityClubAccounting/AuthenticationController.cs#L11-L28",
+          "version": "repo-lines-v1:sha256:7cca0da84f73aa9c64f70697656d23e1bbef92bbeb22c3307d6f862acf84bce2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlZGE3ZjMyYmM4NDUxZDE3YWQ5MmQzYjRlODkyOTA0ZWYwNzc5MzliZDliOGU0NzIxOGM4NDUzNDY2OTUzNDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4MDI4MTViMGE3MTI4NTNkNTQ1NmU3Njk3NzE1ZDY3ODQ1ODYzNTQ1NzA0MTIxZmU0NGQ3OTczOGQ3YTBkMGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJjM2NjODQxNzRlZjg5ODQxMWNhNDFhY2NlZDY3NTM5Y2E2MGQwYTQ4MzcxODZkYzE1Y2MzN2FhYjUzMzdlNDUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b70689021e8d4386a4650c32185b3301",
+      "statement": "Success returns accessToken with HS256, issuer AcuityClubAccounting, audience AcuityClubAccounting.Api, stored username and role, and a 15-minute lifetime.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/src/AcuityClubAccounting/AuthenticationController.cs#L30-L45",
+          "version": "repo-lines-v1:sha256:1b1decf86aef4e1e8f5e22c2d301eb94b9a23e841301274f460ffd02dbe9d12d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1N2RiYTQ4N2IxYjdlZDBmNGY4YmRmNTBkOWUxZWU3MWJkMzNlMzA4ZDJmMjk4OWYwYTNkZGMyNzQyMmNjMTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyZDZiMzcyMmYxZWI4OTUzMjgzNzUzNzkzMGFiMDJjMmZmNmNlNzU0NGVlZDBlODcwZGI3NzZkMDZiN2JlMjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE4YzQ1YTc0MWEwYTA4M2EyZTU4NmJhZDQxYzc5NGUxODM5ZWVjMDAyY2ExMTE5Mzk1MTQ0OGNmZjQ5MDI3NzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3OTRkMDJhODEyMTk0NGQxNzZkMjY1ZTliYjljYzU5ZjZhYjg5MGJjYWRmOGFlZmRlYmRiYmI0ZjJlYTg0NDQifQ"
+        },
+        {
+          "resource": "repo://AcuityClubAccounting/src/AcuityClubAccounting/Program.cs#L16-L17",
+          "version": "repo-lines-v1:sha256:1bf492c674ac6039753c70b124296ea5fafdeaa50da0630d34638c57d4841563:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcyNGYxZDdhZmJkNjdkYWI5NWMyOTBhMDJjNzFkZDMwM2Q1OTJmNTAwOTA5ZjAwZDgwNDc4NDNhYWMwMjE2OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzFmOGM4Y2Y4YzgxODcyMTU5M2MwMmVlMjEzZGZiNjBhMmYzNTI0NTg0YjdhOTQ2ZDE3YjBjZmNmNjVjY2VkMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTYyZjFjODIzODJmMzliY2NiODQyODMzMWM1YjMzNjQ3OWViNTc2YjUzOTFmNDBiNWRhMTY2NDNmNzhlMmRlNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjhiNTc3MTUxNGM3YmNkYTg1NDk1YmE4MzYxYWI2N2U3M2FiOTI0NDM4MjY2ZjQ2ZDE1MmIxZjhlNzg2MjliZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fa03e4c9728740768dcd558a3429f673",
+      "statement": "Startup migrates SQL Server before listening; Users has a unique username, required hash and role, and row version.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/src/AcuityClubAccounting/AccountingContext.cs#L19-L25",
+          "version": "repo-lines-v1:sha256:39b849d5aa3a5262e628ba1190a2a48d9ba993da1e25126fa7efc775b9bc48ce:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWFiZTQ0NTRjZWQxYzg5YWJhM2E4OTA3MGQ0ZjI3NWE5OGQ4ZDU4OWY1MTViZDk3OTk5Mzk4YTk2MmY5NTM5NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGNkNGU4MDZiZTRkYTlmYjk0Njc1ZGM1NzEzODM2ZTQwZTY0ODFiNDIxYjAzZWM3YzMwYjM3ZTA2ZGVjYmQ4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTQ3ZDY1MGZjYzRiMzlhNWE4ZjdlYjBjNzcyOTZjNDBiMzE5ODFlNDZkYzhhZWFkM2Q0ZGM2MmNlOGI2OThmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzc5NGQwMmE4MTIxOTQ0ZDE3NmQyNjVlOWJiOWNjNTlmNmFiODkwYmNhZGY4YWVmZGViZGJiYjRmMmVhODQ0NCJ9"
+        },
+        {
+          "resource": "repo://AcuityClubAccounting/src/AcuityClubAccounting/Program.cs#L11-L28",
+          "version": "repo-lines-v1:sha256:896e72b6ba67fe087eda9836f4c662e0987d531871c572ca1c83b5200244ad39:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzMjEwMWZkMzVmZWUyMWJhNTE1ZmVhNzI2ODQwZDljMDA0ZmRkMjIwZWVkNzAxNWJiZjk5ZTY2MGM2YjA4ZGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiOWM1ZjRhOWFjMTI1YTNkMjNlZDNkNjEwMDlmOTY3NWI4ODUwNjAxMzM2MmUxMDZjNGRiYTM0MzQ0Njk3MjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwYWE4ODg2YWYzYWU5ODVmYzA0Nzc5YTU1Njk0YTUyNWZlNmZjZDBiOTZmNmQxNTM4MTdmNzI4MzcwZjZlM2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE1YjIwYzc0M2IyOGI5NTc0ZTFjYzIyZmI2NzZhMDc5ZmJkNTYwODA5NjQ5YzgyODY2NTM1Mzg1NWE3M2YxNGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fc955cd41f114b9b83126e41a0648979",
+      "statement": "Both seed paths leave existing admin rows intact and require a nonblank Seed:AdminPassword to create admin with role admin and an Identity hash.",
+      "evidence": [
+        {
+          "resource": "repo://AcuityClubAccounting/src/AcuityClubAccounting/AdminSeed.cs#L11-L37",
+          "version": "repo-lines-v1:sha256:0ea4ce9fbd4ed5b7c69dfb6a5981db3ef8bf4e6eb4138ffa9e02f4f08efb184a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkMmEyMzhiZTg5ODEzNTUwZmRlZjhjOTM2ZWEwMWEzY2Y4YmViNzhjZGFjODIzODgzMzk2ZmE4YTJhYmNhNTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5ZWQ3ZjQ4N2ExNjQ2Zjk5ZWNmYTE3ZDE4YzU5ODNlYjIxYTYxYWY5OWFlMmJkYWUxOTY3MmU4YzhkM2Q2ZTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhOGU2OWM3ODliMDczYzc0MzMyN2U0MDNiZGM3MDQxYjYxM2UwM2I3NzhhNmYzMWE4ZTAxZmRmODY0M2I4NTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3OTRkMDJhODEyMTk0NGQxNzZkMjY1ZTliYjljYzU5ZjZhYjg5MGJjYWRmOGFlZmRlYmRiYmI0ZjJlYTg0NDQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-29T17:41:50.903Z"
+  }
+}
